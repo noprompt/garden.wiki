@@ -68,3 +68,27 @@ groups. This means you cannot, for example, convert `px` to `rad` or `Hz` to
 
 In the future, some exceptions to this rule might apply for working with `em`s
 since it's technically possible to compute their contextual value.
+
+### Arithmetic
+
+Now that we have a solid understanding of how units and colors
+operate, we can talk about Garden's generic arithmetic operators.
+While working with functions like `px+`, `color+`, etc. have their
+advantages, sometimes they can get in the way. To get around this
+you can use the operators in the `garden.arithmetic` namespace.
+
+```clojure
+(ns user
+  ;; Unless you want to see a bunch of warnings add this line.
+  (:refer-clojure :exclude '[+ - * /])
+  (:require '[garden.arithmetic :refer [+ - * /]]))
+```
+
+This will allow you to perform operations like this:
+
+```clojure
+user> (+ 20 (color/hsl 0 0 0) 1 (color/rgb 255 0 0))
+#ff1515
+user> (- 20 (px 1) 5 (pt 5))
+7.333333333500001px
+```
