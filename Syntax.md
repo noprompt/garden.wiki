@@ -1,4 +1,4 @@
-## Syntax
+## Introduction
 
 Garden syntax is very similar to Hiccup. If you're familiar with Hiccup you
 should feel right at home working with Garden. If not, don't sweat it! Garden's
