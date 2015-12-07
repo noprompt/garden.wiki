@@ -9,4 +9,4 @@ Libraries and utlities built on Garden:
 - [gardener](https://github.com/facjure/gardener)
 - [mesh](https://github.com/facjure/mesh)
 
-If you've built something on Garden, create a github issue to add your lib to this list.
+If you've built something on Garden, please add to this list.
