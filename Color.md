@@ -1,5 +1,4 @@
-
-## Color
+## Introduction
 
 What would a stylesheet be like with out color? No fun. That's what it
 would be like. And the person who's interested in writing a stylesheet
@@ -63,6 +62,8 @@ user> (color/color+ red green)
 user> (color/analogous red)
 (#ff0000 #ff8000 #ffff00)
 ```
+
+## Advanced
 
 As with units, colors can be added, subtracted, divided and
 multiplied with `color+`, `color-`, `color*`, and `color-div`
