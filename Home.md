@@ -1,1 +1,17 @@
-Welcome to the garden wiki!
+Welcome to the Garden wiki.
+
+This guide will cover the essentials required to understand Garden's Syntax and ecosystem of libraries, plugins, and best practices. 
+
+## Developer Guide
+
+* [[Syntax]]
+* [[Compiler]]
+* [[Units-&-Arithmetic]]
+* [[Color]]
+* [[Media-Queries]]
+
+## Community
+
+* [[Libraries-&-Plugins]]
+* [[Tutorials]]
+* [[Talks]]
