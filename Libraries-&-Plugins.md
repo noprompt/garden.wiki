@@ -10,11 +10,3 @@ Libraries and utlities built on Garden:
 - [mesh](https://github.com/facjure/mesh)
 
 If you've built something on Garden, create a github issue to add your lib to this list.
-
-## Mailing List
-
-* [Google Groups](https://groups.google.com/forum/#!forum/garden-clojure)
-
-## Slack
-
-*  #css channel on [Clojurians](https://clojurians.slack.com)
