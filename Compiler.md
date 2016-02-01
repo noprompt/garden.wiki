@@ -142,20 +142,6 @@ user=> (css
 ".foo{border-radius:3px;-webkit-border-radius:3px;}"
 ```
 
-## REPL
-
-The `garden.repl` namespace provides useful functions for printing the output
-of units, colors, rules, and functions. 
-
-For example:
-
-```clojure
-user=> (require 'garden.repl)
-nil
-user=> (px 16)
-16px
-```
-
 ### Dynamic Styles
 
 To load styles dynamically in browser, you can use
