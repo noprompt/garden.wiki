@@ -9,6 +9,7 @@ This guide will cover the essentials required to understand Garden's Syntax and 
 * [[Units-&-Arithmetic]]
 * [[Color]]
 * [[Media-Queries]]
+* [[REPL]]
 
 ## Community
 
