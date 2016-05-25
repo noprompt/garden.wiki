@@ -191,7 +191,7 @@ user=> (css [:.box (partly-rounded "3px")])
 
 ##### Vectors and Lists
 
-Finally we have vectors and lists which are handled in the same manor when used
+Finally we have vectors and lists which are handled in the same manner when used
 as a declaration value. The semantics of these values increment the level of
 complexity somewhat so be sure you understand their behavior before you use
 them. When you use a vector/list as a value you are asking Garden for a
