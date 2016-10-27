@@ -9,5 +9,6 @@ Libraries and utlities built on Garden:
 - [gardener](https://github.com/facjure/gardener)
 - [mesh](https://github.com/facjure/mesh)
 - [greenhouse](https://github.com/thinktopic/greenhouse)
+- [cljs-css-modules](https://github.com/matthieu-beteille/cljs-css-modules)
 
 If you've built something on Garden, please add to this list.
