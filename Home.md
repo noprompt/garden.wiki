@@ -6,13 +6,13 @@ This guide will cover the essentials required to understand Garden's Syntax and 
 
 * [[Syntax]]
 * [[Compiler]]
-* [[Units-&-Arithmetic]]
+* [[Units & Arithmetic]]
 * [[Color]]
 * [[Media-Queries]]
 * [[REPL]]
 
 ## Community
 
-* [[Libraries-&-Plugins]]
-* [[Tutorials-and-Examples]]
+* [[Libraries & Plugins]]
+* [[Tutorials and Examples]]
 * [[Talks]]
