@@ -14,5 +14,5 @@ This guide will cover the essentials required to understand Garden's Syntax and 
 ## Community
 
 * [[Libraries-&-Plugins]]
-* [[Tutorials]]
+* [[Tutorials-and-Examples]]
 * [[Talks]]
