@@ -2,7 +2,7 @@
 
 If you're interested in automatically compiling your stylesheets be sure to check out [lein-garden](https://github.com/noprompt/lein-garden) plugin or [boot-garden](https://github.com/martinklepsch/boot-garden).
 
-If you're interested in watching & automatically reloading your stylesheets from REPL, they [garden-gnome](https://github.com/Otann/garden-gnome).
+If you're interested in watching & automatically reloading your stylesheets from REPL, then try [garden-gnome](https://github.com/Otann/garden-gnome).
 
 ## Libraries
 
