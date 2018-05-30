@@ -158,7 +158,7 @@ user=> (css [:pre {:font-family "\"Liberation Mono\", Consolas, monospace"}])
 
 ##### Maps
 
-In some cases it would be useful target several properties in a "group" of
+In some cases it would be useful to be able to target several properties in a "group" of
 properties without having to type the same prefix several times. To do this
 with Garden we use maps. Maps as declaration values are used to denote a
 property suffix (IE. `-family` or `-weight`) and may be nested as deeply as
