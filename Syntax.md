@@ -193,7 +193,7 @@ user=> (css [:.box (partly-rounded "3px")])
 
 Finally we have vectors and lists which are handled in the same manner when used
 as a declaration value. The semantics of these values increases the level of
-complexity somewhat, so be sure you understand their behavior before you use
+complexity somewhat, so be sure that you understand their behavior before you use
 them. When you use a vector/list as a value you are asking Garden for a
 *comma* separated list.
 
