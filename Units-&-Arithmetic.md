@@ -80,8 +80,8 @@ you can use the operators in the `garden.arithmetic` namespace.
 ```clojure
 (ns user
   ;; Unless you want to see a bunch of warnings add this line.
-  (:refer-clojure :exclude '[+ - * /])
-  (:require '[garden.arithmetic :refer [+ - * /]]))
+  (:refer-clojure :exclude [+ - * /])
+  (:require [garden.arithmetic :refer [+ - * /]]))
 ```
 
 This will allow you to perform operations like this:
