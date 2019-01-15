@@ -38,7 +38,7 @@ compiled:
 ```
 
 For Clojure generated stylesheets are compressed using the YUI
-Compressor which yeilds much better results when compared with the
+Compressor which yields much better results when compared with the
 previous versions.
 
 ```clojure
