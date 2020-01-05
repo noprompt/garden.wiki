@@ -99,7 +99,7 @@ and allows to compose complex selectors such as this:
 
 An example of comma-separated selectors with pseudo-elements:
 ```clojure
-[:* [(&) (& before) (& after) {:box-sizing "inherit"}]]
+(css [[:* [(&) (& before) (& after) {:box-sizing "inherit"}]]])
 ;; => *, *::before, *::after {\n  box-sizing: inherit;\n}
 ```
 `garden.selectors` namespace also defines a CSS3 selectors's `specificity`
