@@ -6,11 +6,12 @@ If you're interested in watching & automatically reloading your stylesheets from
 
 ## Libraries
 
-Libraries and utlities built on Garden:
+Libraries and utilities built on Garden:
 
 - [gardener](https://github.com/facjure/gardener)
 - [mesh](https://github.com/facjure/mesh)
 - [greenhouse](https://github.com/thinktopic/greenhouse)
 - [cljs-css-modules](https://github.com/matthieu-beteille/cljs-css-modules)
+- [spade](https://github.com/dhleong/spade)
 
 If you've built something on Garden, please add to this list.
