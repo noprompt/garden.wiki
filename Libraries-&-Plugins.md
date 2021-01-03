@@ -13,5 +13,6 @@ Libraries and utilities built on Garden:
 - [greenhouse](https://github.com/thinktopic/greenhouse)
 - [cljs-css-modules](https://github.com/matthieu-beteille/cljs-css-modules)
 - [spade](https://github.com/dhleong/spade)
+- [girouette](https://github.com/green-coder/girouette)
 
 If you've built something on Garden, please add to this list.
