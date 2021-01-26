@@ -14,5 +14,6 @@ Libraries and utilities built on Garden:
 - [cljs-css-modules](https://github.com/matthieu-beteille/cljs-css-modules)
 - [spade](https://github.com/dhleong/spade)
 - [girouette](https://github.com/green-coder/girouette)
+- [garden-watcher](https://github.com/lambdaisland/garden-watcher)
 
 If you've built something on Garden, please add to this list.
