@@ -148,5 +148,9 @@ To load styles dynamically in browser, you can use
 
 ```clojure
 (require '[goog.style] '[garden.core :refer [css]])
-(goog.style/installStyles (css [:body {:background "#ff0000"}]))
+(import '[goog.html SafeStyleSheet] '[goog.string Const])
+(goog.style/installSafeStyleSheet
+ (SafeStyleSheet/fromConstant
+  (Const/from
+   (css [:body {:background "#ff0000"}]))))
 ```
