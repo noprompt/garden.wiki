@@ -31,7 +31,7 @@ user=> (css [:h1 :h2 {:font-weight "none"}])
 "h1,h2{font-weight:none}"
 ```
 
-To target **child selectors** nested vectors may be employed:
+To target **descendant selectors**, nested vectors may be employed:
 
 ```clojure
 user=> (css [:h1 [:a {:text-decoration "none"}]])
